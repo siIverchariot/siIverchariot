@@ -5,7 +5,7 @@ src="https://imgur.com/VPeFIkh.png"/>
 
 <img width="20" 
 src="https://imgur.com/FfPEwqb.png"/>
-.𖦹₊⊹ kіᥕі .. ᥱᥒ𝖿⍴ .. 
+.𖦹₊⊹ kіᥕі / ȷᥱᥲᥒ .. ᥱᥒ𝖿⍴ .. 
   
   . <img width="20" 
      src="https://imgur.com/72n38ZS.png"/>
