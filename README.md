@@ -13,8 +13,7 @@ src="https://imgur.com/FfPEwqb.png"/>
 
 <img width="1000" 
 src="https://imgur.com/72T9vN5.png"/>
-<img width="1000" 
-src="https://imgur.com/aoRWG62.png"/>
+
 <img width="1000" 
 src="https://imgur.com/q2YtvtU.png"/>
 
