@@ -1,8 +1,13 @@
 <img width="1000" 
 src="https://imgur.com/VPeFIkh.png"/>
 
-[atabook](https://kiwibarrett.atabook.org/)
-[strawpage](https://kiwibarrett.straw.page)
+
+
+.𖦹₊⊹ kіᥕі .. ᥱᥒ𝖿⍴ .. 
+  .˚☆ ⍴᥆ᥣᥒᥲrᥱ𝖿𝖿 + mіs𝗍ᥲ 𝖿іᥴ𝗍kіᥒ
+
+
+
 <!--
 **siIverchariot/siIverchariot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
