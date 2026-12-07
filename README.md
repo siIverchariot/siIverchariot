@@ -1,3 +1,8 @@
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=EB+Garamond&size=30&duration=3000&pause=500&color=8E8E8E&width=435&lines=everytime+i+close+my+eyes;i+wake+up+feeling+so+horny;i+can't+get+you+out+of+my+mind;sexin'+you+be+all+i+see;i+would+give+anything+;just+to+make+you+understand+me;i+don't+give+a+damn+about+nothing+else;freek'n+you+is+all+i+need)](https://git.io/typing-svg)
+
+<img width="1000" 
+src="https://imgur.com/72T9vN5.png"/>
+
 <img width="1000" 
 src="https://imgur.com/VPeFIkh.png"/>
 
