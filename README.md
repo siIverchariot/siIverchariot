@@ -14,7 +14,7 @@ src="https://imgur.com/FfPEwqb.png"/>
   
   . <img width="20" 
      src="https://imgur.com/72n38ZS.png"/>
-       .˚☆ ⍴᥆ᥣᥒᥲrᥱ𝖿𝖿 + mіs𝗍ᥲ 𝖿іᥴ𝗍kіᥒ
+       .˚☆ ⍴᥆ᥣᥒᥲrᥱ𝖿𝖿 𝖿іᥴ𝗍kіᥒ
 
 <img width="1000" 
 src="https://imgur.com/72T9vN5.png"/>
