@@ -9,7 +9,7 @@ src="https://imgur.com/RGOmD1J.png"/>
 
 
 <img width="20" 
-src="https://imgur.com/FfPEwqb.png"/>
+src="https://imgur.com/vPYSOdo.png"/>
 .𖦹₊⊹ kіᥕі / ȷᥱᥲᥒ .. ᥱᥒ𝖿⍴ .. 
   
   . <img width="20" 
