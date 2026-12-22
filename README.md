@@ -26,8 +26,7 @@ src="https://imgur.com/vPYSOdo.png"/>
 <img width="1000" 
 src="https://imgur.com/cISJZHP.png"/>
 
-<img width="500" 
-src="https://imgur.com/oZGc2Kd.jpeg"/>
+
 
 
 
