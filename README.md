@@ -23,6 +23,10 @@ src="https://imgur.com/vPYSOdo.png"/>
 [atabook](https://kiwibarrett.atabook.org/)
 [strawpage](https://kiwibarrett.straw.page)
 
+𐃬𐃬𐃬𐃬𐃬 ‎ ‎ ‎ ‎ ‎ ୨୧ ‎ ‎ ‎ ‎ ‎ 𐃬𐃬𐃬𐃬𐃬
+
+[![Hits](https://hits.sh/github.com/siIverchariot.svg?label=stand%20users&color=be8161&labelColor=d8c2b9)](https://hits.sh/github.com/siIverchariot/)
+
 <img width="1000" 
 src="https://imgur.com/cISJZHP.png"/>
 
