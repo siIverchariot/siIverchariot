@@ -16,7 +16,7 @@ src="https://imgur.com/vPYSOdo.png"/>
   
   . <img width="20" 
      src="https://imgur.com/72n38ZS.png"/>
-       .˚☆ ⍴᥆ᥣᥒᥲrᥱ𝖿𝖿 𝖿іᥴ𝗍kіᥒ
+       .˚☆ ⍴᥆ᥣᥒᥲrᥱ𝖿𝖿 𝖿іᥴ𝗍kіᥒ + 𝖿іᥴ𝗍𝖿ᥣᥱᥴ𝗍
 
 𐃬𐃬𐃬𐃬𐃬 ‎ ‎ ‎ ‎ ‎ ୨୧ ‎ ‎ ‎ ‎ ‎ 𐃬𐃬𐃬𐃬𐃬
 
