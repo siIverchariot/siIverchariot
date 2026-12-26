@@ -27,6 +27,8 @@ src="https://imgur.com/vPYSOdo.png"/>
 
 [![Hits](https://hits.sh/github.com/siIverchariot.svg?label=stand%20users&color=be8161&labelColor=d8c2b9)](https://hits.sh/github.com/siIverchariot/)
 
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31bef7dzr5fh6iyhbpqolyxsx6mi&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=b57f3e&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
 <img width="1000" 
 src="https://imgur.com/cISJZHP.png"/>
 
